@@ -1,5 +1,3 @@
-# Files structure
-
 ```
 stargate-plugin-sample
 │   .gitignore
