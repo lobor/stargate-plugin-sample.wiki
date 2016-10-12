@@ -6,6 +6,9 @@ stargate-plugin-sample
 │   webpack.config.js
 │   index.js
 │
+└───config
+|   |   config.js
+|
 └───front
 │   │   index.js
 │   │
