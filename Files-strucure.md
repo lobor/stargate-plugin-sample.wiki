@@ -1,5 +1,7 @@
 # Files structure
+
 - stargate-plugin-sample
+
   | - package.json
   | - webpack.config.js
   | - index.js
