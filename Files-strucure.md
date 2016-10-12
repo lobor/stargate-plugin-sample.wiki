@@ -26,6 +26,14 @@ stargate-plugin-sample
 |               |   style.js
 │   
 └───back
-    │   file021.txt
-    │   file022.txt
+    │   index.js
+    │
+    └───routes
+        │   load.js
+        |
+        └───api
+        │   |   sampleApi.js
+        |
+        └───front
+            |   sampleFront.js
 ```
