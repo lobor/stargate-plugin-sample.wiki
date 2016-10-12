@@ -2,6 +2,7 @@
 
 ```
 stargate-plugin-sample
+│   .gitignore
 │   package.json
 │   webpack.config.js
 │   index.js
