@@ -1,9 +1,12 @@
 For begining fork [stargate-plugin-sample](https://github.com/lobor/stargate-plugin-sample), change name of repository by `stargate-XXXX` where `XXXX` is the plugin's name.
 
-Then, you should clone [Stargate](https://github.com/lobor/stargate)
+Then, you should clone [Stargate](https://github.com/lobor/stargate)  
 `git clone https://github.com/lobor/stargate`
 
-Go to plugins directory
+Go to stargate directory and nstall dependencies of stargate  
+`cd stargate && npm install`
+
+Go to plugins directory  
 `cd ./stargates/plugins`
 
 And clone your project
@@ -17,4 +20,8 @@ Now, you should change path in your project
 
 Go to root directory of stargate, launch `npm install && npm start` and got to http://loclahost:7070
 
+If you need npm packages for you plugin, you could add package on package.json of your plugin, and launch  
+`npm install`  
+
+Also, a file install.js exists, if you want launch a script after dependencies's install
 
