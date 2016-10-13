@@ -1,1 +1,1 @@
-In working progress
+For submit your plugin on store, you should fork branch's stargate update ([link](https://github.com/lobor/stargate/tree/update)), add your plugin information and do a pull request
