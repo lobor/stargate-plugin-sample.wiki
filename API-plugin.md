@@ -89,6 +89,46 @@ For compile your js file, got to root directory of stargate and launch for watch
 or for build  
 `npm run build:js plugins/[name of your plugin]/webpack.config.js`  
 
+## Context of components
+It exists 2 context for your components
+ - socket io
+ - authentification
+
+you call this in your component by:
+```javascript
+class Sample extends React.Component{
+  [...]
+}
+
+Sample.contextTypes = {
+  auth: React.PropTypes.func,
+  io: React.PropTypes.object
+};
+
+export default Sample;
+```
+
+### io
+```javascript
+// run a emit of socket io
+this.context.io.run('sample:get', {test: 'test'}, (dataReturn) => {
+  
+});
+
+// run a on of socket io
+this.context.io.on('sample:onChange', (dataReturn) => {
+  
+});
+
+// run a off of socket io
+this.context.io.off('sample:onChange');
+```
+
+### auth
+```javascript
+this.context.auth() // output: true or false
+this.context.auth(data) // output: set auth and return data value
+```
 
 # Back API
 The back is routes of express and socket, the entry point is `back/index.js`  
