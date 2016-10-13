@@ -12,7 +12,9 @@ And clone your project
 
 Now, you should change path in your project
   - in package.json change `sample-plugin` by `stargate-XXXX`
-  - in webpack.config.js change `pluginsample` by `XXXX`
-  - in index.js change `PluginSample` by `XXXX`
+  - in config/config.js change `pluginsample` by `XXXX`
+  - in front/assets change file's name `pluginsample.js` by `XXXX.js`
+
+Go to root directory of stargate, launch `npm install && npm start` and got to http://loclahost:7070
 
 
