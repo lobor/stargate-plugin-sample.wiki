@@ -1,5 +1,71 @@
+- [Plugin class](#plugin-class)
 - [Front API](#front-api)
 - [Back API](#back-api)
+
+# Plugin class
+The point of entry is `[name of your package]/index.js`  
+When stargate start, or install a plugin, this file is call and load back and front.  
+This file allows you to interact with stargate back. It's a extend class of Plugin
+
+```javascript
+import { Plugin } from './../../core/';
+
+class PluginSample extends Plugin {
+  get props() {
+    return {
+      dependencies: [], // dependencies of your plugin
+      conf: require('./config/config')
+    };
+  }
+
+  // launch when config file has been changed
+  onConfig(){
+  }
+
+  // launch when depencies has been load
+  onDependencies(){
+
+  }
+
+  // launch when back has been load
+  onBack(){
+
+  }
+
+  // launch when front has been load
+  onFront(){
+
+  }
+}
+export default PluginSample;
+```
+
+```javascript
+// plugin class
+class Plugin {
+
+  // load back
+  loadBack() {
+    
+  }
+
+  // set the config file
+  setConfig(conf){
+    
+  }
+
+  // set dependencies
+  setDependencies(deps){
+
+  }
+
+  // load front
+  loadFront() {
+  
+  }
+}
+export default PluginSample;
+```
 
 # Front API
 The point of entry of Webpack bundle is `[directoryPlugin]/front/index.jsx`.  
