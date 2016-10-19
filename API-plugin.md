@@ -27,41 +27,9 @@ class PluginSample extends Plugin {
 
   }
 
-  // launch when back has been load
-  onBack(){
+  // launch when back and front has been load
+  onLoad(){
 
-  }
-
-  // launch when front has been load
-  onFront(){
-
-  }
-}
-export default PluginSample;
-```
-
-```javascript
-// plugin class
-class Plugin {
-
-  // load back
-  loadBack() {
-    
-  }
-
-  // set the config file
-  setConfig(conf){
-    
-  }
-
-  // set dependencies
-  setDependencies(deps){
-
-  }
-
-  // load front
-  loadFront() {
-  
   }
 }
 export default PluginSample;
