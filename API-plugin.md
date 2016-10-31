@@ -17,17 +17,13 @@ class PluginSample extends Plugin {
       conf: require('./config/config')
     };
   }
-
-  // launch when config file has been changed
-  onConfig(){
-  }
-
-  // launch when depencies has been load
-  onDependencies(){
+  
+  // if you need install on system library or other, put your code here
+  install(){
 
   }
 
-  // launch when back and front has been load
+  // launch when back, front and dependencies has been loading
   onLoad(){
 
   }
