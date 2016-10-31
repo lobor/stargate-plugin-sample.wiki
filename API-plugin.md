@@ -168,14 +168,10 @@ A file load the differents routes `back/routes/load.js`
 module.exports = {
 
   // routes for sockect io
-  api: [
-    require('./api/sampleApi'),
-  ],
+  api: require('./api/sampleApi'),
 
   // routes for express
-  front: [
-    require('./front/sampleFront'),
-  ]
+  front: require('./front/sampleFront')
 };
 
 ```
@@ -185,7 +181,7 @@ module.exports = {
 export default [
   {
     'name': 'sample:test', // name of you call of socker
-    'dep': [] // dependencies you need, ex: server, other plugin, socket, etc...
+    'depPlugin': [] // dependencies you need, ex: server, other plugin, socket, etc...
 
     /**
      * params:
@@ -205,7 +201,7 @@ export default [
   {
     'url': '/sample/front', // url for access to this route
     'type': 'get', // method of your call (POST, GET, PUT, DELETE)
-    'dep': [], // dependencies you need, ex: server, other plugin, socket, etc...
+    'require': [], // dependencies you need, ex: server, other plugin, socket, etc...
 
     /**
      * params:
